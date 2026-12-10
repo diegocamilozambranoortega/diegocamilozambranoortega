@@ -9,17 +9,17 @@ I'm a Graphic Design graduate who transitioned into software development through
 
 I'm passionate about combining technology, creativity and accessibility to build inclusive digital solutions.
 
-## 🚀 About Me
+## About Me
 
-- 🎓 Degree in Graphic Design, with a focus on Editorial Design and Production.
-- 💻 Training in Full-Stack Software Development.
-- 🤖 Interested in Artificial Intelligence and API integration.
-- ♿ Passionate about digital accessibility and inclusive technology.
-- 🌱 Continuously learning and improving my programming skills.
-- 💼 Open to Junior Software Developer opportunities.
+-  Degree in Graphic Design, with a focus on Editorial Design and Production.
+-  Training in Full-Stack Software Development.
+-  Interested in Artificial Intelligence and API integration.
+-  Passionate about digital accessibility and inclusive technology.
+-  Continuously learning and improving my programming skills.
+-  Open to Junior Software Developer opportunities.
 
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 ### Backend
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -58,12 +58,12 @@ I'm passionate about combining technology, creativity and accessibility to build
 ![InDesign](https://img.shields.io/badge/InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366)
 
 
-## 🎓 Education
+## Education
 
 - Java Bootcamp — Accenture & UP Academy
 - Degree in Graphic Design — Corporación Escuela de Artes y Letras
 
-## 📫 Let's Connect
+## Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/diegocamilozambranoortega/)
 
